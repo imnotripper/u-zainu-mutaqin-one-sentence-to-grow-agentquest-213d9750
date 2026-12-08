@@ -11,11 +11,13 @@
 # A single idea carried through beats a list of small ones.
 #
 # Winner-bar: 8 candidates dueled pairwise against the published brief
-# (candidates.txt); C1 won the internal duel 3/3 and took the Groq second
-# opinion's only consistent pair (C5 > C2). The winning mechanism is the
-# streak-to-tier loop: every daily check-in visibly advances toward the next
-# badge mint, and a missed day costs a tier — one loop driving both metrics
-# the judge scores, using only the streak data AgentQuest already keeps.
+# (candidates.txt); C1 won the internal duel 3/3. The Groq second opinion
+# was split on C1 (both pairs order-dependent, i.e. noise) but consistently
+# preferred C5 over C2, so it did not overturn the internal pick. The winning
+# mechanism is the streak-to-tier loop: every daily check-in visibly advances
+# toward the next badge mint, and a missed day costs a tier — one loop
+# driving both metrics the judge scores, using only the streak data
+# AgentQuest already keeps.
 
 import os
 
